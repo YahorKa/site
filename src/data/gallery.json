@@ -96,6 +96,12 @@
     "technique": "акварель"
   },
   {
+    "type": "work",
+    "file": "varezhka.jpg",
+    "title": "Варежка",
+    "technique": "гуашь"
+  },
+  {
     "type": "instagram",
     "src": "/gallery/preview1.jpg",
     "href": "https://www.instagram.com/p/DNyCnjM0Nwv/",
